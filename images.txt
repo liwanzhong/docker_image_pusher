@@ -1,1 +1,2 @@
 snipe/snipe-it
+mariadb:13.0.2
