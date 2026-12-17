@@ -1,1 +1,1 @@
-mariadb:13.0.2
+eclipse-temurin:8-jre
